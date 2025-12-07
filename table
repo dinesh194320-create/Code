@@ -1,0 +1,76 @@
+<html>
+    <head>
+        <title>TABLES</title>
+    </head>
+    <body>
+        <table border="1"
+        cellpadding="10px"
+        cellspacing="10px"
+        height="200px"
+        width="500px"
+        bgcolor="gold"
+        bordercolor="red">
+        <!-- background="download.jpeg" -->
+            <caption>ONE PIECE</caption>
+        <tr>
+            <th>S.NO</th>
+            <th>CREW MATES</th>
+            <th>NICKNAMES</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>MONKEY.D.LUFFY</td>
+            <td>JOYBOY</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>RORONOA ZORO</td>
+            <td>KING OF HELL</td>
+        </tr>
+        <td>3</td>
+        <td>SANJI</td>
+        <td>BLACK LEG SANJI</td>
+        <tr>
+            <td>4</td>
+            <td>USOOP</td>
+            <td>WARRIOR OF THE SEA</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>NAMI</td>
+            <td>SWAN</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>ROBIN</td>
+            <td>ARCHOLOGIST</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>CHOPPER</td>
+            <td>DOCTOR</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>BROOK</td>
+            <td>SINGER</td>
+        </tr>
+        <tr>
+            <td>9</td>
+            <td>FRANKY</trd>
+            <td rowspan="2">SHIPWRITE</td>
+            
+        </tr>
+        <tr>
+            <td>10</td>
+            <td>JENIBE</td>
+        </tr>
+        <tr>
+            <th colspan="2">CREWMATES</th>
+            <td>10</td>
+        </tr>
+
+    </body>
+</html>
+<!-- coloum span :colspan -->
+  <!-- row span : rowspan -->
